@@ -1,1 +1,1 @@
-print("Hola Mundo, estoy dominando Git")
+print("Hola Mundo")
